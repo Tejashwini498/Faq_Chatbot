@@ -33,4 +33,4 @@ An intelligent chatbot that answers frequently asked questions automatically. De
 1. Clone the repository
    ```bash
    git clone https://github.com/Tejashwini498/Faq_chatbot.git
-   cd faq-chatbot
+   cd Faq_chatbot
